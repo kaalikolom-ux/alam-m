@@ -326,7 +326,7 @@ The Supreme Lord Himself stands in this humble one''s home;</p></blockquote>
 <p class="mt-8 pt-4 border-t border-border/30 text-center text-sm text-muted-foreground italic">A personal reading of the original poem and life story. These interpretations reflect the writer''s own understanding, not a definitive reading of every metaphor by Shahnaz.</p>',
   NULL,
   1,
-  '2026-11-05T06:00:00.000Z',
+  '2026-12-04T06:00:00.000Z',
   '6a308470-2d8d-4cd8-996b-a96de32efdc2',
   datetime('now'),
   datetime('now')

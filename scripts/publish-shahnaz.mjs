@@ -5,7 +5,7 @@ const articleId = "b2c3d4e5-f6a7-4890-8123-bcdef0123456";
 const slug = "shahnaz-ekti-kobita-jibonkotha-bhalobashar-path";
 const categoryId = "555b556e-d5be-46be-bd97-16aa41828db8"; // স্মৃতিকথা
 const authorId = "6a308470-2d8d-4cd8-996b-a96de32efdc2";
-const publishedAt = "2026-11-05T06:00:00.000Z";
+const publishedAt = "2026-12-04T06:00:00.000Z";
 
 const titleBn = "শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ";
 const titleEn = "Shahnaz: A Poem, Some Untold Life Stories, and a Reading of Love";
