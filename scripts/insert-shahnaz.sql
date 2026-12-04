@@ -3,8 +3,8 @@ INSERT OR REPLACE INTO articles (
 ) VALUES (
   'b2c3d4e5-f6a7-4890-8123-bcdef0123456',
   'shahnaz-ekti-kobita-jibonkotha-bhalobashar-path',
-  'শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ',
-  'Shahnaz: A Poem, Some Untold Life Stories, and a Reading of Love',
+  'কবিতার ভাঁজে ভাঁজে লুকিয়ে থাকা তোর জীবনকথা',
+  'Your Life Story Hidden Within the Folds of the Poem',
   'একজন নারীর অতীত, নিঃসঙ্গতা, হারিয়ে যাওয়া ভালোবাসা এবং নতুন করে অনুভব করার আকাঙ্ক্ষাকে তাঁর কবিতার ভাঁজে ভাঁজে খুঁজে ফেরার এক ব্যক্তিগত প্রয়াস।',
   'A personal endeavor to trace a woman''s past, solitude, lost love, and longing to feel anew through the folds of her poetry.',
   '<p class="text-base sm:text-lg italic text-muted-foreground leading-relaxed border-b border-border/50 pb-6 mb-8">একজন নারীর অতীত, নিঃসঙ্গতা, হারিয়ে যাওয়া ভালোবাসা এবং নতুন করে অনুভব করার আকাঙ্ক্ষাকে তাঁর কবিতার ভাঁজে ভাঁজে খুঁজে ফেরার এক ব্যক্তিগত প্রয়াস।</p>

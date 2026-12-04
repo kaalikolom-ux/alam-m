@@ -7,8 +7,8 @@ const categoryId = "555b556e-d5be-46be-bd97-16aa41828db8"; // স্মৃতি
 const authorId = "6a308470-2d8d-4cd8-996b-a96de32efdc2";
 const publishedAt = "2026-12-04T02:59:00.000Z";
 
-const titleBn = "শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ";
-const titleEn = "Shahnaz: A Poem, Some Untold Life Stories, and a Reading of Love";
+const titleBn = "কবিতার ভাঁজে ভাঁজে লুকিয়ে থাকা তোর জীবনকথা";
+const titleEn = "Your Life Story Hidden Within the Folds of the Poem";
 const excerptBn = "একজন নারীর অতীত, নিঃসঙ্গতা, হারিয়ে যাওয়া ভালোবাসা এবং নতুন করে অনুভব করার আকাঙ্ক্ষাকে তাঁর কবিতার ভাঁজে ভাঁজে খুঁজে ফেরার এক ব্যক্তিগত প্রয়াস।";
 const excerptEn = "A personal endeavor to trace a woman's past, solitude, lost love, and longing to feel anew through the folds of her poetry.";
 

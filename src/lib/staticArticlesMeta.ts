@@ -3,8 +3,8 @@ export const STATIC_ARTICLES_META = [
   {
     "id": "b2c3d4e5-f6a7-4890-8123-bcdef0123456",
     "slug": "shahnaz-ekti-kobita-jibonkotha-bhalobashar-path",
-    "title_bn": "শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ",
-    "title_en": "Shahnaz: A Poem, Some Untold Life Stories, and a Reading of Love",
+    "title_bn": "কবিতার ভাঁজে ভাঁজে লুকিয়ে থাকা তোর জীবনকথা",
+    "title_en": "Your Life Story Hidden Within the Folds of the Poem",
     "excerpt_bn": "একজন নারীর অতীত, নিঃসঙ্গতা, হারিয়ে যাওয়া ভালোবাসা এবং নতুন করে অনুভব করার আকাঙ্ক্ষাকে তাঁর কবিতার ভাঁজে ভাঁজে খুঁজে ফেরার এক ব্যক্তিগত প্রয়াস।",
     "excerpt_en": "A personal endeavor to trace a woman's past, solitude, lost love, and longing to feel anew through the folds of her poetry.",
     "cover_image_url": null,
