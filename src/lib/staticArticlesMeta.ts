@@ -1,6 +1,23 @@
 // Auto-generated static metadata for articles (UTF-8 without BOM)
 export const STATIC_ARTICLES_META = [
   {
+    "id": "b2c3d4e5-f6a7-4890-8123-bcdef0123456",
+    "slug": "shahnaz-ekti-kobita-jibonkotha-bhalobashar-path",
+    "title_bn": "শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ",
+    "title_en": "Shahnaz: A Poem, Some Untold Life Stories, and a Reading of Love",
+    "excerpt_bn": "একজন নারীর অতীত, নিঃসঙ্গতা, হারিয়ে যাওয়া ভালোবাসা এবং নতুন করে অনুভব করার আকাঙ্ক্ষাকে তাঁর কবিতার ভাঁজে ভাঁজে খুঁজে ফেরার এক ব্যক্তিগত প্রয়াস।",
+    "excerpt_en": "A personal endeavor to trace a woman's past, solitude, lost love, and longing to feel anew through the folds of her poetry.",
+    "cover_image_url": null,
+    "published": 1,
+    "published_at": "2026-12-04T02:59:00.000Z",
+    "created_at": "2026-12-04T02:59:00.000Z",
+    "author_name_bn": "আলম",
+    "author_name_en": "Alam",
+    "category_name_bn": "স্মৃতিকথা",
+    "category_name_en": "Memoir",
+    "category_slug": "smritikotha"
+  },
+  {
     "id": "a1b2c3d4-e5f6-4789-0123-abcdef012345",
     "slug": "ami-meyer-baba-hote-perechhi",
     "title_bn": "আমি মেয়ের বাবা হতে পেরেছি",
