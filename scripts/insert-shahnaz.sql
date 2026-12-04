@@ -3,8 +3,8 @@ INSERT OR REPLACE INTO articles (
 ) VALUES (
   'b2c3d4e5-f6a7-4890-8123-bcdef0123456',
   'shahnaz-ekti-kobita-jibonkotha-bhalobashar-path',
-  'কবিতার ভাঁজে ভাঁজে লুকিয়ে থাকা তোর জীবনকথা',
-  'Your Life Story Hidden Within the Folds of the Poem',
+  'শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ',
+  'Shahnaz: A Poem, Some Untold Life Stories, and a Reading of Love',
   'একজন নারীর অতীত, নিঃসঙ্গতা, হারিয়ে যাওয়া ভালোবাসা এবং নতুন করে অনুভব করার আকাঙ্ক্ষাকে তাঁর কবিতার ভাঁজে ভাঁজে খুঁজে ফেরার এক ব্যক্তিগত প্রয়াস।',
   'A personal endeavor to trace a woman''s past, solitude, lost love, and longing to feel anew through the folds of her poetry.',
   '<p class="text-base sm:text-lg italic text-muted-foreground leading-relaxed border-b border-border/50 pb-6 mb-8">একজন নারীর অতীত, নিঃসঙ্গতা, হারিয়ে যাওয়া ভালোবাসা এবং নতুন করে অনুভব করার আকাঙ্ক্ষাকে তাঁর কবিতার ভাঁজে ভাঁজে খুঁজে ফেরার এক ব্যক্তিগত প্রয়াস।</p>
@@ -326,7 +326,7 @@ The Supreme Lord Himself stands in this humble one''s home;</p></blockquote>
 <p class="mt-8 pt-4 border-t border-border/30 text-center text-sm text-muted-foreground italic">A personal reading of the original poem and life story. These interpretations reflect the writer''s own understanding, not a definitive reading of every metaphor by Shahnaz.</p>',
   NULL,
   1,
-  '2026-12-04T02:59:00.000Z',
+  '2026-11-05T06:00:00.000Z',
   '6a308470-2d8d-4cd8-996b-a96de32efdc2',
   datetime('now'),
   datetime('now')
