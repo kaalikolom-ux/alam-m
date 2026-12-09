@@ -1,6 +1,23 @@
 // Auto-generated static metadata for articles (UTF-8 without BOM)
 export const STATIC_ARTICLES_META = [
   {
+    "id": "c3d4e5f6-a7b8-4901-9234-cdef01234567",
+    "slug": "shekol",
+    "title_bn": "🔗শেকল",
+    "title_en": "🔗Shackles",
+    "excerpt_bn": "যে মানুষটাকে এতটা কাছে চাইছি, তারও হয়তো কিছু অদৃশ্য দেয়াল আছে, কিছু না বলা অভিমান, কিছু অসমাপ্ত দায়, কিংবা হাত-পায়ে পরানো এমন শেকল—যার চাবিটাও তার নিজের কাছে নেই।",
+    "excerpt_en": "Perhaps the one we long to hold so close also carries unseen walls, unspoken hurts, unfinished duties—or shackles upon their hands and feet whose key isn't even in their own keeping.",
+    "cover_image_url": null,
+    "published": 1,
+    "published_at": "2026-12-09T06:56:00.000Z",
+    "created_at": "2026-12-09T06:56:00.000Z",
+    "author_name_bn": "আলম",
+    "author_name_en": "Alam",
+    "category_name_bn": "কবিতা",
+    "category_name_en": "Poetry",
+    "category_slug": "kobita"
+  },
+  {
     "id": "b2c3d4e5-f6a7-4890-8123-bcdef0123456",
     "slug": "shahnaz-ekti-kobita-jibonkotha-bhalobashar-path",
     "title_bn": "শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ",

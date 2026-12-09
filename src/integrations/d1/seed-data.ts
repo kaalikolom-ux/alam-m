@@ -2,6 +2,20 @@
 export const INITIAL_SEED_DATA = {
   "articles": [
     {
+      "id": "c3d4e5f6-a7b8-4901-9234-cdef01234567",
+      "slug": "shekol",
+      "title_bn": "🔗শেকল",
+      "title_en": "🔗Shackles",
+      "excerpt_bn": "যে মানুষটাকে এতটা কাছে চাইছি, তারও হয়তো কিছু অদৃশ্য দেয়াল আছে, কিছু না বলা অভিমান, কিছু অসমাপ্ত দায়, কিংবা হাত-পায়ে পরানো এমন শেকল—যার চাবিটাও তার নিজের কাছে নেই।",
+      "excerpt_en": "Perhaps the one we long to hold so close also carries unseen walls, unspoken hurts, unfinished duties—or shackles upon their hands and feet whose key isn't even in their own keeping.",
+      "content_bn": "<div class=\"my-6 rounded-2xl border border-border/60 border-l-4 border-l-primary bg-card/60 p-6 sm:p-8 shadow-sm space-y-6 text-base sm:text-[17px] leading-[2.05] font-serif text-foreground/95\">\n  <p>আমরা কেন জানি নিজের জন্যই বড্ড বেশি স্বার্থপর,<br>\nনিজের চাওয়াগুলোকে ভালোবাসার নাম দিয়ে সাজাই,<br>\nতারপর মানুষটাকে নিজের মতো করে পেতে চাই।</p>\n\n  <p>একবারও ভাবি না,<br>\nযে মানুষটাকে এতটা কাছে চাইছি,<br>\nতারও হয়তো কিছু অদৃশ্য দেয়াল আছে,<br>\nকিছু না বলা অভিমান,<br>\nকিছু অসমাপ্ত দায়,<br>\nকিংবা হাত-পায়ে পরানো এমন শেকল 🔗<br>\nযার চাবিটাও তার নিজের কাছে নেই।</p>\n\n  <p>আমরা শুধু আমাদের অপেক্ষার হিসাব রাখি,<br>\nকতক্ষণ সে কথা বলল না,<br>\nকেন একটু বেশি সময় দিল না,<br>\nকেন আগের মতো করে কাছে এলো না।</p>\n\n  <p>অথচ খোঁজ নিই না,<br>\nতার দিনগুলো কেমন কাটছে,<br>\nকতটা ক্লান্তি জমেছে বুকের ভেতর,<br>\nকতটা পথ তাকে একা পেরোতে হচ্ছে।</p>\n\n  <p>আমরা চাই, সে আমাদের জন্য সময় বের করুক,<br>\nনিজের সব ব্যস্ততা সরিয়ে রাখুক,<br>\nআমাদের মন খারাপের কারণগুলো বুঝে নিক,<br>\nঅথচ তার মন খারাপের ভাষা পড়তে শিখি না।</p>\n\n  <blockquote class=\"leading-loose text-foreground/95\"><p class=\"!mb-0\">ভালোবাসা কি তবে শুধু পাওয়ার নাম?<br>\nশুধু নিজের শূন্যতা ভরাট করার আয়োজন?<br>\nমানুষকে কাছে টেনে রাখার অদৃশ্য কোনো অধিকার?</p></blockquote>\n\n  <p>আমার তো মনে হয়,<br>\nভালোবাসা মানে কখনো কখনো একটু দূরে দাঁড়ানো,<br>\nতার আটকে থাকা দিনগুলোর প্রতি সহানুভূতিশীল হওয়া,<br>\nতার শেকলগুলোকে নিজের অভিমান দিয়ে<br>\nআরও ভারী করে না তোলা।</p>\n\n  <p class=\"!mb-0 font-medium text-foreground\">যে মানুষটাকে ভালোবাসি,<br>\nতাকে আমার মতো করে পাওয়ার চেয়ে<br>\nতার মতো করে বাঁচতে দেওয়াটাই<br>\nহয়তো ভালোবাসার সবচেয়ে সুন্দরতম নাম।</p>\n</div>\n\n<p class=\"mt-8 font-semibold text-primary\">©আলম <span class=\"text-xs font-normal text-muted-foreground block mt-1 font-sans\">৯ ডিসেম্বর ২০২৬ইং, বেলা ১২টা ৫৬মি.</span></p>",
+      "content_en": "<div class=\"my-6 rounded-2xl border border-border/60 border-l-4 border-l-primary bg-card/60 p-6 sm:p-8 shadow-sm space-y-6 text-base sm:text-[17px] leading-[2.05] font-serif text-foreground/95\">\n  <p>Somehow we are all a little too selfish for ourselves,<br>\nDressing our own desires in the name of love,<br>\nAnd then wanting the other person solely on our own terms.</p>\n\n  <p>We never stop once to think—<br>\nThe person we long to pull so close<br>\nMay also have invisible walls around them,<br>\nUnspoken hurts,<br>\nUnfinished obligations,<br>\nOr shackles bound around their hands and feet 🔗<br>\nWhose key is not even in their own possession.</p>\n\n  <p>We only keep ledger of our waiting:<br>\nHow long they did not speak,<br>\nWhy they could not spare a little more time,<br>\nWhy they did not draw near the way they used to.</p>\n\n  <p>Yet we never ask<br>\nHow their days are passing,<br>\nHow much weariness has gathered inside their chest,<br>\nHow far a road they have had to walk alone.</p>\n\n  <p>We want them to carve out time for us,<br>\nTo push aside all their own busy hours,<br>\nTo understand every reason behind our heavy hearts—<br>\nYet we never learn to read the language of their sorrow.</p>\n\n  <blockquote class=\"leading-loose text-foreground/95\"><p class=\"!mb-0\">Is love, then, only another name for taking?<br>\nMerely an arrangement to fill our own emptiness?<br>\nSome unseen right to keep holding someone near?</p></blockquote>\n\n  <p>It seems to me instead<br>\nThat love sometimes means standing a little apart,<br>\nBeing gentle toward their captive days,<br>\nAnd never making their shackles heavier<br>\nWith the weight of our own wounded pride.</p>\n\n  <p class=\"!mb-0 font-medium text-foreground\">Rather than possessing the one I love<br>\nIn the shape I wish for myself,<br>\nPerhaps letting them live in their own true way<br>\nIs the loveliest name of love.</p>\n</div>\n\n<p class=\"mt-8 font-semibold text-primary\">©Alam <span class=\"text-xs font-normal text-muted-foreground block mt-1 font-sans\">9 December 2026, 12:56 PM</span></p>",
+      "cover_image_url": null,
+      "published": 1,
+      "published_at": "2026-12-09T06:56:00.000Z",
+      "author_id": "6a308470-2d8d-4cd8-996b-a96de32efdc2"
+    },
+    {
       "id": "b2c3d4e5-f6a7-4890-8123-bcdef0123456",
       "slug": "shahnaz-ekti-kobita-jibonkotha-bhalobashar-path",
       "title_bn": "শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ",
@@ -644,6 +658,10 @@ export const INITIAL_SEED_DATA = {
   ],
   "verse_translations": [],
   "article_categories": [
+    {
+      "article_id": "c3d4e5f6-a7b8-4901-9234-cdef01234567",
+      "category_id": "fa17b7b2-a53b-4d67-b2bb-3828971b72ba"
+    },
     {
       "article_id": "b2c3d4e5-f6a7-4890-8123-bcdef0123456",
       "category_id": "555b556e-d5be-46be-bd97-16aa41828db8"
