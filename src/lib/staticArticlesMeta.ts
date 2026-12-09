@@ -1,6 +1,23 @@
 // Auto-generated static metadata for articles (UTF-8 without BOM)
 export const STATIC_ARTICLES_META = [
   {
+    "id": "f6a7b8c9-d0e1-4234-9567-f01234567890",
+    "slug": "40-50-bochoreo-ki-songi-khoja-bhul",
+    "title_bn": "৪০-৫০ বছরেও কি সঙ্গী খোঁজা ভুল?",
+    "title_en": "Is Searching for a Companion at 40–50 a Mistake?",
+    "excerpt_bn": "মানুষের জীবনে ভালোবাসার কোনো নির্দিষ্ট বয়সসীমা নেই। বয়স নয়, সম্পর্কের যোগ্যতা নির্ধারিত হওয়া উচিত সততা, সম্মান, দায়িত্ববোধ এবং পারস্পরিক সম্মতির ভিত্তিতে।",
+    "excerpt_en": "There is no age limit to love in human life. The worthiness of a relationship should be judged by honesty, respect, responsibility, and mutual consent—not by age.",
+    "cover_image_url": null,
+    "published": 1,
+    "published_at": "2026-12-09T17:00:00.000Z",
+    "created_at": "2026-12-09T17:00:00.000Z",
+    "author_name_bn": "আলম",
+    "author_name_en": "Alam",
+    "category_name_bn": "গল্প",
+    "category_name_en": "Stories",
+    "category_slug": "golpo"
+  },
+  {
     "id": "e5f6a7b8-c9d0-4123-9456-ef0123456789",
     "slug": "zip-filer-bhetor-tumi",
     "title_bn": "জিপ ফাইলের ভেতর তুমি",
