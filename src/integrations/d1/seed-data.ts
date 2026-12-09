@@ -16,6 +16,20 @@ export const INITIAL_SEED_DATA = {
       "author_id": "6a308470-2d8d-4cd8-996b-a96de32efdc2"
     },
     {
+      "id": "d4e5f6a7-b8c9-4012-9345-def012345678",
+      "slug": "morichikar-sathe-atmiyata",
+      "title_bn": "মরীচিকার সাথে আত্মীয়তা",
+      "title_en": "Kinship with a Mirage",
+      "excerpt_bn": "কখনো কখনো সেই খোঁজ এতটাই গভীর হয়, মরীচিকাকেও জল ভেবে ঝাঁপিয়ে পড়ি, নিজের ভেতরের সমস্ত আবেগ অনুভূতি উজাড় করে আত্মাহুতি দিই—এক অদেখা সম্পর্কের কাছে।",
+      "excerpt_en": "Sometimes that search runs so deep we mistake a mirage for water and leap in, pouring out every feeling within us in sacrifice to an unseen bond.",
+      "content_bn": "<div class=\"my-6 rounded-2xl border border-border/60 border-l-4 border-l-primary bg-card/60 p-6 sm:p-8 shadow-sm space-y-6 text-base sm:text-[17px] leading-[2.05] font-serif text-foreground/95\">\n  <p>সোশ্যাল মিডিয়া জুড়ে আমার -<br>\nকত কত বন্ধু, কত নাম, কত মুখ,<br>\nকত পরিচিতির ভিড়,<br>\nকারও সঙ্গে প্রতিদিন কথা হয়,<br>\nকারও সঙ্গে জমে থাকে দিনের পর দিন গল্প -<br>\nভালোবাসার।</p>\n\n  <p>কেউ ইনবক্সে এসে মন খারাপের খবর নেয়,<br>\nকেউ মাঝরাতে একটা ভয়েস কল করে,<br>\nঅথবা একটু ঘনিষ্ঠতা বাড়লে মোবাইলের পর্দায়<br>\nমুখোমুখি বসে যাই আমরা।</p>\n\n  <p>চেহারা দেখা হয়, হাসি বিনিময় হয়,<br>\nমনে হয়,<br>\nমানুষটাকে বুঝি চিনে ফেলেছি, অথচ<br>\nতার চোখের আড়ালে কত অচেনা অন্ধকার,<br>\nকত না বলা কথা,<br>\nকত গোপন অধ্যায়!</p>\n\n  <p>আত্মা ভাগ করে নেওয়ার অভিনয়ও চলে,<br>\nযদিও সত্যিকারের ভাগাভাগি হয় সামান্যই,<br>\nবেশিরভাগ সময় আমরা একে অন্যকে দেখি, দেখাই<br>\nনিজেদের সাজানো জীবনের কিছু পাতা।</p>\n\n  <p>কেউ দেখায় সুখ,<br>\nকেউ দেখায় অভিমান,<br>\nকেউ ভালোবাসার শব্দে সাজিয়ে রাখে ইনবক্স,<br>\nআর আমরা সেই শব্দের ভেতর খুঁজে ফিরি -<br>\nএকটা নির্ভরতার ঠিকানা।</p>\n\n  <blockquote class=\"leading-loose text-foreground/95\"><p class=\"!mb-0\">কখনো কখনো সেই খোঁজ এতটাই গভীর হয়,<br>\nমরীচিকাকেও জল ভেবে ঝাঁপিয়ে পড়ি,<br>\nনিজের ভেতরের সমস্ত আবেগ অনুভূতি<br>\nউজাড় করে আত্মাহুতি দিই -<br>\nএক অদেখা সম্পর্কের কাছে।</p></blockquote>\n\n  <p class=\"!mb-0 font-medium text-foreground\">তারপর একদিন বুঝতে পারি,<br>\nপর্দার ওপাশের মানুষটি হয়তো বন্ধু ছিল, কিন্তু<br>\nআমার মতো করে কখনো আপন ছিল না।</p>\n</div>\n\n<p class=\"mt-8 font-semibold text-primary\">©আলম <span class=\"text-xs font-normal text-muted-foreground block mt-1 font-sans\">৯ ডিসেম্বর ২০২৬ইং, সকাল ৯টা</span></p>",
+      "content_en": "<div class=\"my-6 rounded-2xl border border-border/60 border-l-4 border-l-primary bg-card/60 p-6 sm:p-8 shadow-sm space-y-6 text-base sm:text-[17px] leading-[2.05] font-serif text-foreground/95\">\n  <p>Across social media around me—<br>\nSo many friends, so many names, so many faces,<br>\nSuch a crowd of familiar strangers.<br>\nWith some, conversation flows every single day;<br>\nWith others, day after day gathers stories—<br>\nOf love.</p>\n\n  <p>Someone steps into the inbox to ask why the heart feels heavy,<br>\nSomeone places a voice call at midnight,<br>\nOr, when closeness grows a little deeper,<br>\nWe sit face to face across a phone screen.</p>\n\n  <p>Faces are seen, smiles are traded,<br>\nAnd it feels<br>\nAs though we have come to know the person—yet<br>\nBehind their eyes lie so many unfamiliar shadows,<br>\nSo many unspoken words,<br>\nSo many secret chapters!</p>\n\n  <p>Even the pretense of sharing souls goes on,<br>\nThough real sharing is rare indeed;<br>\nMost of the time we watch, and show each other<br>\nOnly curated pages of our arranged lives.</p>\n\n  <p>One shows joy,<br>\nAnother shows wounded pride,<br>\nSomeone lines the inbox with tender words of love,<br>\nAnd inside those words we keep searching—<br>\nFor an address we can lean on.</p>\n\n  <blockquote class=\"leading-loose text-foreground/95\"><p class=\"!mb-0\">Sometimes that search runs so deep<br>\nWe mistake even a mirage for water and leap in,<br>\nPouring out every emotion inside us<br>\nIn sacrifice—<br>\nBefore an unseen bond.</p></blockquote>\n\n  <p class=\"!mb-0 font-medium text-foreground\">Then one day we come to understand:<br>\nThe person beyond the screen may have been a friend, yet<br>\nNever truly belonged to us the way we belonged to them.</p>\n</div>\n\n<p class=\"mt-8 font-semibold text-primary\">©Alam <span class=\"text-xs font-normal text-muted-foreground block mt-1 font-sans\">9 December 2026, 9:00 AM</span></p>",
+      "cover_image_url": null,
+      "published": 1,
+      "published_at": "2026-12-09T03:00:00.000Z",
+      "author_id": "6a308470-2d8d-4cd8-996b-a96de32efdc2"
+    },
+    {
       "id": "b2c3d4e5-f6a7-4890-8123-bcdef0123456",
       "slug": "shahnaz-ekti-kobita-jibonkotha-bhalobashar-path",
       "title_bn": "শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ",
@@ -658,6 +672,10 @@ export const INITIAL_SEED_DATA = {
   ],
   "verse_translations": [],
   "article_categories": [
+    {
+      "article_id": "d4e5f6a7-b8c9-4012-9345-def012345678",
+      "category_id": "fa17b7b2-a53b-4d67-b2bb-3828971b72ba"
+    },
     {
       "article_id": "c3d4e5f6-a7b8-4901-9234-cdef01234567",
       "category_id": "fa17b7b2-a53b-4d67-b2bb-3828971b72ba"

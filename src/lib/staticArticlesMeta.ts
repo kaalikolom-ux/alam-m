@@ -18,6 +18,23 @@ export const STATIC_ARTICLES_META = [
     "category_slug": "kobita"
   },
   {
+    "id": "d4e5f6a7-b8c9-4012-9345-def012345678",
+    "slug": "morichikar-sathe-atmiyata",
+    "title_bn": "মরীচিকার সাথে আত্মীয়তা",
+    "title_en": "Kinship with a Mirage",
+    "excerpt_bn": "কখনো কখনো সেই খোঁজ এতটাই গভীর হয়, মরীচিকাকেও জল ভেবে ঝাঁপিয়ে পড়ি, নিজের ভেতরের সমস্ত আবেগ অনুভূতি উজাড় করে আত্মাহুতি দিই—এক অদেখা সম্পর্কের কাছে।",
+    "excerpt_en": "Sometimes that search runs so deep we mistake a mirage for water and leap in, pouring out every feeling within us in sacrifice to an unseen bond.",
+    "cover_image_url": null,
+    "published": 1,
+    "published_at": "2026-12-09T03:00:00.000Z",
+    "created_at": "2026-12-09T03:00:00.000Z",
+    "author_name_bn": "আলম",
+    "author_name_en": "Alam",
+    "category_name_bn": "কবিতা",
+    "category_name_en": "Poetry",
+    "category_slug": "kobita"
+  },
+  {
     "id": "b2c3d4e5-f6a7-4890-8123-bcdef0123456",
     "slug": "shahnaz-ekti-kobita-jibonkotha-bhalobashar-path",
     "title_bn": "শাহনাজ: একটি কবিতা, কিছু অপ্রকাশিত জীবনকথা এবং ভালোবাসার পাঠ",
