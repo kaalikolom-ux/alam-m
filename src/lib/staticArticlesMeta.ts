@@ -1,6 +1,23 @@
 // Auto-generated static metadata for articles (UTF-8 without BOM)
 export const STATIC_ARTICLES_META = [
   {
+    "id": "e5f6a7b8-c9d0-4123-9456-ef0123456789",
+    "slug": "zip-filer-bhetor-tumi",
+    "title_bn": "জিপ ফাইলের ভেতর তুমি",
+    "title_en": "You Inside a Zip File",
+    "excerpt_bn": "যত সৌন্দর্য জিপ ফাইল করে রেখেছিলে, চল্লিশ পেরোতেই তার সব পাসওয়ার্ড খুলে গেল, তুমি নারী থেকে আরও বেশি নারী হয়ে গেলে।",
+    "excerpt_en": "All the beauty you kept zipped away unlocked all its passwords the moment you crossed forty—and from a woman, you became all the more woman.",
+    "cover_image_url": null,
+    "published": 1,
+    "published_at": "2026-12-09T16:09:00.000Z",
+    "created_at": "2026-12-09T16:09:00.000Z",
+    "author_name_bn": "আলম",
+    "author_name_en": "Alam",
+    "category_name_bn": "কবিতা",
+    "category_name_en": "Poetry",
+    "category_slug": "kobita"
+  },
+  {
     "id": "c3d4e5f6-a7b8-4901-9234-cdef01234567",
     "slug": "shekol",
     "title_bn": "🔗শেকল",
