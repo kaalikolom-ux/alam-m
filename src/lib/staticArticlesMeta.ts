@@ -1,6 +1,23 @@
 // Auto-generated static metadata for articles (UTF-8 without BOM)
 export const STATIC_ARTICLES_META = [
   {
+    "id": "a7b8c9d0-e1f2-4345-9678-0123456789ab",
+    "slug": "nordomay-bose-akash-dekha",
+    "title_bn": "🔵 নর্দমায় বসে আকাশ দেখা",
+    "title_en": "🔵 Watching the Sky from the Gutter",
+    "excerpt_bn": "নর্দমায় বসে মানুষের আকাশ দেখা হয়তো খুব একটা শোভন নয়, তবু আমার তো আকাশ দেখার অভ্যাস আছে। তাই ময়লার ভেতরে বসেও মাঝে মাঝে মেঘের সৌন্দর্য খুঁজে নিই।",
+    "excerpt_en": "Looking up at the sky while sitting in a gutter may not seem very graceful, yet watching the sky is a habit of mine—so even from the filth below, I sometimes find the beauty of the clouds.",
+    "cover_image_url": null,
+    "published": 1,
+    "published_at": "2026-12-10T07:43:00.000Z",
+    "created_at": "2026-12-10T07:43:00.000Z",
+    "author_name_bn": "আলম",
+    "author_name_en": "Alam",
+    "category_name_bn": "কবিতা",
+    "category_name_en": "Poetry",
+    "category_slug": "kobita"
+  },
+  {
     "id": "f6a7b8c9-d0e1-4234-9567-f01234567890",
     "slug": "40-50-bochoreo-ki-songi-khoja-bhul",
     "title_bn": "৪০-৫০ বছরেও কি সঙ্গী খোঁজা ভুল?",

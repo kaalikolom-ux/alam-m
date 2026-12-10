@@ -2,6 +2,20 @@
 export const INITIAL_SEED_DATA = {
   "articles": [
     {
+      "id": "a7b8c9d0-e1f2-4345-9678-0123456789ab",
+      "slug": "nordomay-bose-akash-dekha",
+      "title_bn": "🔵 নর্দমায় বসে আকাশ দেখা",
+      "title_en": "🔵 Watching the Sky from the Gutter",
+      "excerpt_bn": "নর্দমায় বসে মানুষের আকাশ দেখা হয়তো খুব একটা শোভন নয়, তবু আমার তো আকাশ দেখার অভ্যাস আছে। তাই ময়লার ভেতরে বসেও মাঝে মাঝে মেঘের সৌন্দর্য খুঁজে নিই।",
+      "excerpt_en": "Looking up at the sky while sitting in a gutter may not seem very graceful, yet watching the sky is a habit of mine—so even from the filth below, I sometimes find the beauty of the clouds.",
+      "content_bn": "<div class=\"my-6 rounded-2xl border border-border/60 border-l-4 border-l-primary bg-card/60 p-6 sm:p-8 shadow-sm space-y-6 text-base sm:text-[17px] leading-[2.05] font-serif text-foreground/95\">\n  <p>তাৎক্ষণিক যা মনে আসে, বলে ফেলি<br>\nকথার আগে শব্দগুলোকে<br>\nখুব একটা বাছাই করে নিই না।<br>\nকখনো তাতে তোমার মন খারাপ হয়,<br>\nকখনো ঠোঁটের কোণে হাসি জমে,<br>\nকখনো ভাবো, বুঝি রোমান্টিক হওয়ার চেষ্টা করছি।</p>\n\n  <p>অথচ আমার কথার ভেতর<br>\nতুমি যে এত রকম অর্থ খুঁজে পাও,<br>\nসেটা ভেবেই আমার হাসি পায়।<br>\nতোমার এই দুই রকম ভাবনাই<br>\nআমাকে একেবারে নর্দমায় নামিয়ে দেয়।</p>\n\n  <p>তারপর সেখানেই বসে থাকি,<br>\nনিজের ছায়ার সঙ্গে গল্প করি,<br>\nকে কী ভাবল, কেন ভাবল,<br>\nসেসবের হিসাব মেলানোর চেষ্টা করি না।</p>\n\n  <blockquote class=\"leading-loose text-foreground/95\"><p class=\"!mb-0\">নর্দমায় বসে মানুষের আকাশ দেখা<br>\nহয়তো খুব একটা শোভন নয়,<br>\nতবু আমার তো আকাশ দেখার অভ্যাস আছে।<br>\nতাই ময়লার ভেতরে বসেও<br>\nমাঝে মাঝে মেঘের সৌন্দর্য খুঁজে নিই।</p></blockquote>\n\n  <p>যা মনে আসে, তাই বলি,<br>\nযা বলতে ইচ্ছে করে, তাই লিখি,<br>\nকথার মধ্যে বাড়তি কোনো প্রতিশ্রুতি নেই,<br>\nআবার সব কথাই যে অর্থহীন, তাও নয়।</p>\n\n  <p class=\"!mb-0 font-medium text-foreground\">তুমি কষ্ট পেলে সেটা তোমার অনুভব,<br>\nরোমান্টিকতা খুঁজে পেলে সেটাও তোমার পাঠ।<br>\nআমি শুধু আমার মতো করে কথা বলি,<br>\nনর্দমায় বসে থাকা মানুষটার<br>\nএর চেয়ে সুন্দর কোনো স্বাধীনতা নেই।</p>\n</div>\n\n<p class=\"mt-8 font-semibold text-primary\">©আলম <span class=\"text-xs font-normal text-muted-foreground block mt-1 font-sans\">১০ ডিসেম্বর ২০২৬ইং, বেলা ১টা ৪৩মি.</span></p>",
+      "content_en": "<div class=\"my-6 rounded-2xl border border-border/60 border-l-4 border-l-primary bg-card/60 p-6 sm:p-8 shadow-sm space-y-6 text-base sm:text-[17px] leading-[2.05] font-serif text-foreground/95\">\n  <p>Whatever crosses my mind in the moment, I speak aloud;<br>\nBefore speaking, I scarcely<br>\nSort and polish my words.<br>\nSometimes they leave your heart heavy,<br>\nSometimes a smile gathers at the corner of your lips,<br>\nSometimes you wonder if I am trying to sound romantic.</p>\n\n  <p>Yet inside my plain words,<br>\nThe sheer variety of meanings you manage to uncover<br>\nCannot help but make me smile.<br>\nBoth of those thoughts of yours<br>\nPush me straight down into the gutter.</p>\n\n  <p>So right there I stay seated,<br>\nTalking quietly with my own shadow;<br>\nWho thought what, and why they thought it—<br>\nI do not try to balance those accounts.</p>\n\n  <blockquote class=\"leading-loose text-foreground/95\"><p class=\"!mb-0\">Looking up at the sky while sitting in a gutter<br>\nMay not appear very proper,<br>\nYet gazing at the sky is a habit of mine.<br>\nSo even seated amid the filth,<br>\nEvery now and then I find the beauty of the clouds.</p></blockquote>\n\n  <p>What comes to mind, I say;<br>\nWhat longs to be spoken, I write.<br>\nThere are no extra promises hidden in my words,<br>\nYet neither is every word meaningless.</p>\n\n  <p class=\"!mb-0 font-medium text-foreground\">If you feel hurt, that is your own feeling;<br>\nIf you find romance there, that too is your reading.<br>\nI only speak in the way that is mine—<br>\nFor someone sitting inside the gutter,<br>\nThere is no lovelier freedom than this.</p>\n</div>\n\n<p class=\"mt-8 font-semibold text-primary\">©Alam <span class=\"text-xs font-normal text-muted-foreground block mt-1 font-sans\">10 December 2026, 1:43 PM</span></p>",
+      "cover_image_url": null,
+      "published": 1,
+      "published_at": "2026-12-10T07:43:00.000Z",
+      "author_id": "6a308470-2d8d-4cd8-996b-a96de32efdc2"
+    },
+    {
       "id": "f6a7b8c9-d0e1-4234-9567-f01234567890",
       "slug": "40-50-bochoreo-ki-songi-khoja-bhul",
       "title_bn": "৪০-৫০ বছরেও কি সঙ্গী খোঁজা ভুল?",
@@ -700,6 +714,10 @@ export const INITIAL_SEED_DATA = {
   ],
   "verse_translations": [],
   "article_categories": [
+    {
+      "article_id": "a7b8c9d0-e1f2-4345-9678-0123456789ab",
+      "category_id": "fa17b7b2-a53b-4d67-b2bb-3828971b72ba"
+    },
     {
       "article_id": "f6a7b8c9-d0e1-4234-9567-f01234567890",
       "category_id": "0b772921-f656-483b-9f0d-664ebabede53"

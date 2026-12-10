@@ -104,6 +104,14 @@ export function generateArticleOgSvg({
   const titleSvgElements = titleLines
     .map((line, idx) => {
       const y = contentStartY + (idx * titleLineHeight);
+      if (idx === 0 && line.startsWith('🔵')) {
+        const cleanLine = line.replace(/^🔵\s*/, '');
+        const r = Math.round(titleFontSize * 0.36);
+        const cx = 85 + r;
+        const cy = y - Math.round(titleFontSize * 0.34);
+        const textX = cx + r + 18;
+        return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#blueSurface)" stroke="#bae6fd" stroke-width="1.5" filter="url(#textGlow)" />\n    <text x="${textX}" y="${y}" font-family="'Noto Serif Bengali', 'Hind Siliguri', 'Nirmala UI', serif" font-size="${titleFontSize}" font-weight="800" fill="#ffffff" filter="url(#textGlow)">${escapeXml(cleanLine)}</text>`;
+      }
       return `<text x="85" y="${y}" font-family="'Noto Serif Bengali', 'Hind Siliguri', 'Nirmala UI', serif" font-size="${titleFontSize}" font-weight="800" fill="#ffffff" filter="url(#textGlow)">${escapeXml(line)}</text>`;
     })
     .join('\n    ');
