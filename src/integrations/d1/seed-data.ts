@@ -2,6 +2,20 @@
 export const INITIAL_SEED_DATA = {
   "articles": [
     {
+      "id": "4f3fc3b2-2374-41bb-b5aa-abfb836a7d96",
+      "slug": "chole-eso-chupichupi-opekkhar-kache",
+      "title_bn": "চলে এসো চুপিচুপি অপেক্ষার কাছে",
+      "title_en": "Come Quietly to Where Longing Waits",
+      "excerpt_bn": "আমার কলমের ছোঁয়া তোমার কবিতার ‘পরে—সখি, যেথায় আছো ভালো থেকো, হৃদয় ছোঁয়ায় নাম লিখিয়ে চলে এসো চুপিচুপি অপেক্ষার কাছে...",
+      "excerpt_en": "At the touch of my pen upon your poem—wherever you are, my dear, stay well and come quietly to where longing waits...",
+      "content_bn": "<div class=\"my-6 rounded-2xl border border-border/60 border-l-4 border-l-primary bg-card/60 p-6 sm:p-8 shadow-sm space-y-6 text-base sm:text-[17px] leading-[2.05] font-serif text-foreground/95\">\n  <p>আমার কলমের ছোঁয়া<br>\nতোমার কবিতার ‘পরে<br>\nআবার আন্দোলিত হই<br>\nইচ্ছে করে আরেকবার ছুঁই<br>\nআরেকবার…<br>\nতোমায় কবিতায় সাঁজাতে</p>\n\n  <blockquote class=\"leading-loose text-foreground/95\"><p class=\"!mb-0\">কবিতা হও<br>\nকবিতা হবে? কবিতা সাঁজতে?<br>\nবাসা বাঁধবে মনের ঘরে<br>\nহৃদয়ের ছোঁয়ায় নাম হারাবে</p></blockquote>\n\n  <p>আচ্ছা, এখন তবে আসি<br>\nআবেগী হইয়ো না</p>\n\n  <p class=\"!mb-0 font-medium text-foreground\">সখি, যেথায় আছো ভালো থেকো<br>\nহৃদয় ছোঁয়ায় নাম লিখিয়ে<br>\nচলে এসো চুপিচুপি<br>\nঅপেক্ষার কাছে—<br>\nকবিতার কল্পরাজ্যে<br>\nকবিতা সাঁজতে<br>\nকবিতা সাঁজাতে<br>\nঅপেক্ষার কাছে…</p>\n</div>\n\n<p class=\"mt-8 font-semibold text-primary\">©আলম <span class=\"text-xs font-normal text-muted-foreground block mt-1 font-sans\">২৯ এপ্রিল ২০২৪ইং, রাত ১০টা ৩৬মি.</span></p>",
+      "content_en": "<div class=\"my-6 rounded-2xl border border-border/60 border-l-4 border-l-primary bg-card/60 p-6 sm:p-8 shadow-sm space-y-6 text-base sm:text-[17px] leading-[2.05] font-serif text-foreground/95\">\n  <p>At the touch of my pen<br>\nUpon your poem,<br>\nI am stirred once again—<br>\nLonging to touch it one more time,<br>\nOne more time…<br>\nTo adorn you in verse</p>\n\n  <blockquote class=\"leading-loose text-foreground/95\"><p class=\"!mb-0\">Become poetry—<br>\nWill you be poetry, dressed in verse?<br>\nBuild a home inside the chambers of the heart,<br>\nAnd lose your name to the touch of the soul</p></blockquote>\n\n  <p>Very well, let me take my leave for now—<br>\nDo not grow overly tender</p>\n\n  <p class=\"!mb-0 font-medium text-foreground\">Beloved friend, wherever you are, stay well;<br>\nInscribing your name with the touch of the heart,<br>\nCome quietly, softly,<br>\nTo where longing waits—<br>\nInto the dream-realm of poetry,<br>\nTo be dressed as poetry,<br>\nTo adorn poetry,<br>\nRight here beside waiting…</p>\n</div>\n\n<p class=\"mt-8 font-semibold text-primary\">©Alam <span class=\"text-xs font-normal text-muted-foreground block mt-1 font-sans\">29 April 2024, 10:36 PM</span></p>",
+      "cover_image_url": null,
+      "published": 1,
+      "published_at": "2026-12-11T05:10:00.000Z",
+      "author_id": "6a308470-2d8d-4cd8-996b-a96de32efdc2"
+    },
+    {
       "id": "a7b8c9d0-e1f2-4345-9678-0123456789ab",
       "slug": "nordomay-bose-akash-dekha",
       "title_bn": "🔵 নর্দমায় বসে আকাশ দেখা",
@@ -714,6 +728,10 @@ export const INITIAL_SEED_DATA = {
   ],
   "verse_translations": [],
   "article_categories": [
+    {
+      "article_id": "4f3fc3b2-2374-41bb-b5aa-abfb836a7d96",
+      "category_id": "fa17b7b2-a53b-4d67-b2bb-3828971b72ba"
+    },
     {
       "article_id": "a7b8c9d0-e1f2-4345-9678-0123456789ab",
       "category_id": "fa17b7b2-a53b-4d67-b2bb-3828971b72ba"

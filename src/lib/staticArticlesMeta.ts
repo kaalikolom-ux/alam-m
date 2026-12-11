@@ -1,6 +1,23 @@
 // Auto-generated static metadata for articles (UTF-8 without BOM)
 export const STATIC_ARTICLES_META = [
   {
+    "id": "4f3fc3b2-2374-41bb-b5aa-abfb836a7d96",
+    "slug": "chole-eso-chupichupi-opekkhar-kache",
+    "title_bn": "চলে এসো চুপিচুপি অপেক্ষার কাছে",
+    "title_en": "Come Quietly to Where Longing Waits",
+    "excerpt_bn": "আমার কলমের ছোঁয়া তোমার কবিতার ‘পরে—সখি, যেথায় আছো ভালো থেকো, হৃদয় ছোঁয়ায় নাম লিখিয়ে চলে এসো চুপিচুপি অপেক্ষার কাছে...",
+    "excerpt_en": "At the touch of my pen upon your poem—wherever you are, my dear, stay well and come quietly to where longing waits...",
+    "cover_image_url": null,
+    "published": 1,
+    "published_at": "2026-12-11T05:10:00.000Z",
+    "created_at": "2026-12-11T05:10:00.000Z",
+    "author_name_bn": "আলম",
+    "author_name_en": "Alam",
+    "category_name_bn": "কবিতা",
+    "category_name_en": "Poetry",
+    "category_slug": "kobita"
+  },
+  {
     "id": "a7b8c9d0-e1f2-4345-9678-0123456789ab",
     "slug": "nordomay-bose-akash-dekha",
     "title_bn": "🔵 নর্দমায় বসে আকাশ দেখা",
